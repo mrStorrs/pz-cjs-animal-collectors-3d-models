@@ -1,0 +1,53 @@
+{
+  "source_hashes": {
+    "CjsAnimalCollectors.tiles": "ce2e30cda2f2d06612bb4ee76d65f58691b616c1618008e94a7870003ab5eec2",
+    "texturepacks/CjsAnimalCollectors.pack": "00a5d091aa65379b297d839f8f6baa5f303b3271f666940ab6e7c9ebd2554de5"
+  },
+  "sprites": {
+    "cjs_animal_collectors_01_0": {
+      "machine": "Milk Collector",
+      "recipe_facing": "E",
+      "triangle_count": 308,
+      "properties": {
+        "solidtrans": "solidtrans",
+        "Material": "Metal"
+      }
+    },
+    "cjs_animal_collectors_01_1": {
+      "machine": "Egg Collector",
+      "recipe_facing": "S",
+      "triangle_count": 372,
+      "properties": {
+        "solidtrans": "solidtrans",
+        "Material": "Wood"
+      }
+    },
+    "cjs_animal_collectors_01_2": {
+      "machine": "Wool Collector",
+      "recipe_facing": "S",
+      "triangle_count": 468,
+      "properties": {
+        "solidtrans": "solidtrans",
+        "Material": "Wood"
+      }
+    },
+    "cjs_animal_collectors_01_3": {
+      "machine": "Feather and Manure Collector",
+      "recipe_facing": "S",
+      "triangle_count": 296,
+      "properties": {
+        "solidtrans": "solidtrans",
+        "Material": "Wood"
+      }
+    },
+    "cjs_animal_collectors_01_4": {
+      "machine": "Carcass Freezer",
+      "recipe_facing": "E",
+      "triangle_count": 132,
+      "properties": {
+        "solidtrans": "solidtrans",
+        "Material": "Metal"
+      }
+    }
+  }
+}

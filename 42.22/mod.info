@@ -1,0 +1,8 @@
+name=CJS Animal Collectors 3D Models
+id=cjsAnimalCollectors3DModels
+description=Project Viewpoint models for all five CJS Animal Collectors machines.
+poster=poster.png
+author=CJ Storrs
+modversion=1.0.0
+versionMin=42.22.0
+require=\cjsAnimalCollectors,\Viewpoint
